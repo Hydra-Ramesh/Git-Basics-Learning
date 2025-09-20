@@ -1,1 +1,21 @@
 Hey Currently I am learning Git and Github
+Note of Todays
+1) For Version Check -> git --version
+2) For Check the List of Git User -> git config --list
+3) For Configure user -> git config --global user.name "Your Git User Name"
+                         git config --global user.email "Your Git User Email"
+4) Init the Local Repo -> git init
+5) Checking the Status -> git status
+6) Adding file to the Repo -> git add .(for all file)
+				git add *.fileformat(selected file format)
+				git add filename (selected file only)
+7) Removing file from Repo -> git rm --cached filename(for selected file name)
+				git rm --cached *.fileformat(for selected file format)
+8) Give commit message -> git commit -m "Your Commit Message"
+9) For Checking the Commit Message -> git log
+10) Create a branch -> git branch -M branchname (by default is will be main branch)
+11) To see all exiting branch -> git branch
+12) For Switching the Branch -> git checkout branch name
+12) Add Remote Repo to Your Local Repo -> Copy from your Remote Platform
+13) Push all thing in Remote Repo -> git push -u origin main
+	
